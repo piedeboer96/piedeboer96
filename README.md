@@ -1,3 +1,3 @@
 # Hey, I'm Pie 👋
 
-AI Engineer based in **Berlin**.
+Backend Engineer at **Nomerra**, based in **Berlin**. 
